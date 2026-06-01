@@ -1,0 +1,29 @@
+# Java/Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# AWS Sertifikaları (Güvenlik için yüklenmemeli)
+simulator/certs/*
+!simulator/certs/.gitkeep
+
+# İşletim Sistemi Dosyaları
+.DS_Store
+Thumbs.db
